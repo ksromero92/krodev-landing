@@ -1,13 +1,7 @@
-import React from "react";
+﻿import React from "react";
 import ReactDOM from "react-dom/client";
-import App from "./pages/App";
+import Page from "./pages/LandingPreview";
 import "./index.css";
-
-const Page = import.meta.env.DEV &&
-  new URLSearchParams(location.search).get("preview") === "landing-v2"
-  ? React.lazy(() => import("./pages/LandingPreview"))
-  : App;
-
 ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
   <React.StrictMode>
     <Page />
